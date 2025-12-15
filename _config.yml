@@ -1,0 +1,18 @@
+title: Ali Ashrafov - Personal Portfolio
+description: Personal portfolio website showcasing projects from SITE1101 course
+author: Ali Ashrafov
+email: ali.ashrafov@student.ada.edu.az
+
+# Site settings
+baseurl: ""
+url: "https://elieshrefov7.github.io"
+
+# Social links
+github_username: elieshrefov7
+codecademy_username: aliashrafov
+
+# Build settings
+markdown: kramdown
+theme: minima
+sass:
+  sass_dir: assets/css
